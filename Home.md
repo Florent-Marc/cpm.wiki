@@ -6,12 +6,12 @@ CPM — Content’s Pack Modifier — est un éditeur de packs DynamX avec une i
 
 | Votre objectif | Guide |
 | --- | --- |
-| Installer CPM et ouvrir un pack | [[Premiers pas|Premiers-pas]] |
-| Créer un véhicule et importer OBJ, MTL et textures | [[Création guidée|Creation-guidee]] |
-| Vérifier les roues, le volant et les collisions | [[Aperçu 3D et collisions|Preview-3D-et-collisions]] |
-| Ajouter des paramètres et prendre en charge un addon | [[Propriétés et addons|Proprietes-et-addons]] |
-| Enregistrer un dossier, ZIP ou DNXPACK | [[Exporter un pack|Exporter-un-pack]] |
-| Publier sur un serveur OpenMPS | [[OpenMPS|OpenMPS]] |
+| Installer CPM et ouvrir un pack | [Premiers pas](https://github.com/Florent-Marc/cpm/wiki/Premiers-pas) |
+| Créer un véhicule et importer OBJ, MTL et textures | [Création guidée](https://github.com/Florent-Marc/cpm/wiki/Creation-guidee) |
+| Vérifier les roues, le volant et les collisions | [Aperçu 3D et collisions](https://github.com/Florent-Marc/cpm/wiki/Preview-3D-et-collisions) |
+| Ajouter des paramètres et prendre en charge un addon | [Propriétés et addons](https://github.com/Florent-Marc/cpm/wiki/Proprietes-et-addons) |
+| Enregistrer un dossier, ZIP ou DNXPACK | [Exporter un pack](https://github.com/Florent-Marc/cpm/wiki/Exporter-un-pack) |
+| Publier sur un serveur OpenMPS | [OpenMPS](https://github.com/Florent-Marc/cpm/wiki/OpenMPS) |
 
 ## À savoir avant de travailler
 
